@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox Responsive Layout</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f6fa;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #2f3640;
+            padding: 15px 20px;
+            color: rgb(212, 50, 50);
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-links a {
+            color: rgb(72, 205, 31);
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .flex-demo {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px;
+            background-color: #dcdde1;
+        }
+
+        .flex-item {
+            background-color: #40739e;
+            color: white;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+
+            flex-basis: 200px;
+            flex-grow: 1;
+            flex-shrink: 1;
+        }
+
+        .flex-item.large {
+            flex-grow: 2;
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        .card button {
+            padding: 10px;
+            border: none;
+            background-color: #44bd32;
+            color: rgb(13, 157, 66);
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .flex-demo {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">MyWebsite</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+    <h2>Flexbox Properties Demo</h2>
+
+    <div class="flex-demo">
+        <div class="flex-item">Item 1</div>
+        <div class="flex-item large">Item 2 (flex-grow: 2)</div>
+        <div class="flex-item">Item 3</div>
+        <div class="flex-item">Item 4</div>
+    </div>
+
+    <h2>Responsive Card Layout</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Card One</h3>
+            <p>This is a responsive card using Flexbox layout.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h3>Card Two</h3>
+            <p>Cards wrap automatically on smaller screens.</p>
+            <button>Read More</button>
+        </div>
+
+        <div class="card">
+            <h3>Card Three</h3>
+            <p>Flexbox makes layouts flexible and responsive.</p>
+            <button>Read More</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

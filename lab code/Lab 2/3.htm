@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Positioning and Display Demo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h2 {
+            background-color: #9ea190;
+            padding: 10px;
+        }
+
+        .static-box {
+            position: static;
+            background-color: #759dcf;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .relative-box {
+            position: relative;
+            top: 10px;
+            left: 20px;
+            background-color: #a4b0be;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .absolute-container {
+            position: relative;
+            height: 120px;
+            background-color: #ced6e0;
+            margin-bottom: 20px;
+        }
+
+        .absolute-box {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #70a1ff;
+            color: white;
+            padding: 10px;
+        }
+
+        .fixed-box {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background-color: #ff4757;
+            color: white;
+            padding: 10px;
+        }
+
+        .sticky-box {
+            position: sticky;
+            top: 0;
+            background-color: #2ed573;
+            color: white;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+
+        .block {
+            display: block;
+            background-color: #ffa502;
+            margin: 5px 0;
+            padding: 5px;
+        }
+
+        .inline {
+            display: inline;
+            background-color: #3a2783;
+            padding: 5px;
+        }
+
+        .inline-block {
+            display: inline-block;
+            width: 120px;
+            height: 50px;
+            background-color: #1e90ff;
+            color: white;
+            text-align: center;
+            line-height: 50px;
+            margin: 5px;
+        }
+
+        .none {
+            display: none;
+        }
+
+        .z-container {
+            position: relative;
+            height: 150px;
+            margin-bottom: 20px;
+        }
+
+        .box1 {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            z-index: 1;
+        }
+
+        .box2 {
+            position: absolute;
+            top: 40px;
+            left: 40px;
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            z-index: 2;
+        }
+
+
+        .overflow-hidden {
+            width: 200px;
+            height: 60px;
+            overflow: hidden;
+            background-color: #dcdde1;
+            margin-bottom: 10px;
+        }
+
+        .overflow-scroll {
+            width: 200px;
+            height: 60px;
+            overflow: scroll;
+            background-color: #dcdde1;
+            margin-bottom: 10px;
+        }
+
+        .overflow-auto {
+            width: 200px;
+            height: 60px;
+            overflow: auto;
+            background-color: #dcdde1;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Positioning and Display Properties</h1>
+
+    <div class="sticky-box">Sticky Header (Scroll to see effect)</div>
+
+    <h2>Positioning</h2>
+
+    <div class="static-box">Static Position (Default)</div>
+
+    <div class="relative-box">Relative Position</div>
+
+    <div class="absolute-container">
+        Absolute Container
+        <div class="absolute-box">Absolute Position</div>
+    </div>
+
+    <h2>Display Properties</h2>
+
+    <div class="block">Block Element</div>
+    <div class="block">Another Block Element</div>
+
+    <span class="inline">Inline Element</span>
+    <span class="inline">Inline Element</span>
+
+    <br><br>
+
+    <div class="inline-block">Box 1</div>
+    <div class="inline-block">Box 2</div>
+
+    <div class="none">This text is hidden (display: none)</div>
+
+    <h2>Z-Index</h2>
+
+    <div class="z-container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+    </div>
+
+    <h2>Overflow</h2>
+
+    <div class="overflow-hidden">
+        This content is too long and will be hidden.
+    </div>
+
+    <div class="overflow-scroll">
+        This content is too long and will always show scrollbars.
+    </div>
+
+    <div class="overflow-auto">
+        This content is too long and scrollbars appear only when needed.
+    </div>
+
+    <div class="fixed-box">Fixed Position</div>
+
+</body>
+
+</html>

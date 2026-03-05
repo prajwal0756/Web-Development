@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSS Demo</title>
+    <style>
+        :root {
+            --primary: #4a69bd;
+            --secondary: #6a89cc;
+            --accent: #f6b93b;
+            --bg: #f5f6fa;
+            --text: #2f3640;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+            background-color: var(--primary);
+            color: rgb(37, 174, 128);
+        }
+
+        .btn {
+            margin: 20px;
+            padding: 15px 30px;
+            border: none;
+            background-color: var(--secondary);
+            color: rgb(28, 23, 101);
+            font-size: 16px;
+            cursor: pointer;
+            position: relative;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--accent);
+            transform: scale(1.05);
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        .btn::before {
+            content: "";
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
+            border: 2px solid var(--accent);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .btn:hover::before {
+            opacity: 1;
+        }
+
+        input {
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid var(--secondary);
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            border-color: var(--accent);
+        }
+
+        .card {
+            width: 300px;
+            padding: 20px;
+            background-color: white;
+            margin: 20px;
+            position: relative;
+            animation: float 3s infinite ease-in-out;
+        }
+
+        .card::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 5px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                width: 90%;
+            }
+
+            header {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>Data science/header>
+
+    <button class="btn">Hover Me</button>
+
+    <input type="text" placeholder="Focus on me">
+
+    <div class="card">
+        Responsive animated card using CSS
+    </div>
+
+</body>
+
+</html>

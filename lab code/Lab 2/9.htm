@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information Table</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+        }
+
+        .table-container {
+            max-width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+            background-color: #ffffff;
+        }
+
+        caption {
+            caption-side: top;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2f3640;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #dcdde1;
+        }
+
+        th {
+            background-color: #273c75;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f1f2f6;
+        }
+
+        tr:hover {
+            background-color: #dcdde1;
+        }
+
+        @media (max-width: 768px) {
+            table {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="table-container">
+        <table>
+            <caption>Student Information</caption>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Course</th>
+                <th>Email</th>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>Prajwal subedi</td>
+                <td>19</td>
+                <td>Male</td>
+                <td>Computer Science</td>
+                <td>Prajwal@example.com</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Kapil Dev</td>
+                <td>20</td>
+                <td>Male</td>
+                <td>Information Technology</td>
+                <td>kapil83@example.com</td>
+            </tr>
+            <tr>
+                <td>103</td>
+                <td>Virat kholi</td>
+                <td>18</td>
+                <td>Male</td>
+                <td>Engineering</td>
+                <td>koli18@example.com</td>
+            </tr>
+            <tr>
+                <td>104</td>
+                <td>Ronaldo</td>
+                <td>21</td>
+                <td>Male</td>
+                <td>Business</td>
+                <td>cr7@example.com</td>
+            </tr>
+            <tr>
+                <td>105</td>
+                <td>Balen shah</td>
+                <td>22</td>
+                <td>Male</td>
+                <td>Computer Science</td>
+                <td>balen@example.com</td>
+            </tr>
+            <tr>
+                <td>106</td>
+                <td>Rohit sharma</td>
+                <td>20</td>
+                <td>Male</td>
+                <td>Engineering</td>
+                <td>rohit@example.com</td>
+            </tr>
+            <tr>
+                <td>107</td>
+                <td>MD shiraj</td>
+                <td>19</td>
+                <td>Male</td>
+                <td>Information Technology</td>
+                <td>shiraj@example.com</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+
+</html>
