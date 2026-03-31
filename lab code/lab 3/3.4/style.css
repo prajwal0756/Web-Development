@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6fb;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.container {
+    padding: 30px;
+    width: 350px;
+    margin: auto;
+}
+
+img {
+    width: 150px;
+    margin: 20px 0;
+}
+
+#status {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0 20px;
+}
+
+button {
+    padding: 10px 18px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2d89ef;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b5fbf;
+}

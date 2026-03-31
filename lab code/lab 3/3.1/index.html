@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        padding: 20px;
+    }
+
+    h2 {
+        margin-block: 20px;
+    }
+
+    #add-item-button {
+        padding: 5px;
+        border-radius: 5px;
+        background-color: rgb(24, 233, 24);
+        border-color: rgba(0, 128, 0, 0.401);
+        margin-inline: 20px;
+    }
+
+    #remove-item-button {
+        padding: 5px;
+        border-radius: 5px;
+        background-color: rgb(233, 55, 24);
+        border-color: rgba(128, 36, 0, 0.401);
+        margin-inline: 20px;
+    }
+
+    .button-container {
+        margin-bottom: 20px;
+    }
+
+    #submit-button {
+        padding: 5px;
+        border-radius: 5px;
+        background-color: rgb(233, 223, 24);
+        border-color: rgba(128, 36, 0, 0.401);
+        margin-inline: 20px;
+    }
+
+    form>input {
+        height: 30px;
+        border-radius: 5px;
+    }
+
+    form{
+        display: none;
+    }
+
+    .container {
+        background-color: rgb(255, 203, 134);
+        border: 1px solid black;
+        border-radius: 10px;
+        padding: 20px;
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .item {
+        background-color: rgb(255, 255, 255);
+        padding: 5px;
+        border-radius: 0 5px 5px 0;
+        border-left: 5px solid red;
+    }
+</style>
+
+<body>
+    <h2>Dynamic List Controller</h2>
+    <div class="button-container">
+        <button id="add-item-button">Add Item</button>
+        <button id="remove-item-button">Remove last item</button>
+    </div>
+
+    <form id="form-id">
+        <label for="input-item">Type the name of item</label>
+        <input type="text" id="input-item">
+        <button type="submit" id='submit-button'>Add Item</button>
+    </form>
+
+    <div class="container" id="item-container">
+        <div class="item">
+            This is an item
+        </div>
+        <div class="item">
+            This is an item
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
